@@ -33,10 +33,12 @@ Switch to drawing mode from design mode
 2. Select the projected view to generate orthographic projections
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+<img width="780" height="724" alt="image" src="https://github.com/user-attachments/assets/1e91c35a-4e62-49f6-94fc-c1c569526107" />
+
 
 ## OUTPUT
 
+<img width="780" height="550" alt="image" src="https://github.com/user-attachments/assets/da3a1542-136a-4f23-ba7a-fab8506af082" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
